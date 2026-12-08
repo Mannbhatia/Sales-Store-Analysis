@@ -1,5 +1,5 @@
 /* If you don't wan't to write update and delete 
-command to you table you can use this techinque 
+command to your table you can use this techinque 
 it simply just extract the clean data 
 from your unclean table and 
 then you put that to another table  
