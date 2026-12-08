@@ -1,3 +1,24 @@
+
+/*
+Project: Sales Store Analysis
+
+Description:
+Analyzed store sales data to identify:
+1. Top 5 best-selling products by quantity.
+2. Products with the highest cancellations.
+3. Peak purchase times during the day.
+4. Top 5 highest-spending customers.
+5. Highest revenue-generating product categories.
+6. Return and cancellation rates by product category.
+7. Most preferred payment methods.
+8. Purchasing behavior across different age groups.
+9. Monthly sales trends.
+10. Gender-based product category preferences.
+
+Tool: SQL Server (SSMS)
+Author: Mann Bhatia
+*/
+
 use cleaning;
 go
 -----------------------------------
