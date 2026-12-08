@@ -493,7 +493,7 @@ case
 	when customer_age between 41 and 50 then '41-50'
 	else '50 plus'
 end as age_bucket,
-count(customer_id) as total_customer,
+count(distinct customer_id) as total_customer,
 format(sum(price*quantity),'C0','en-IN') as total_purchase
 from store 
 group by 
